@@ -42,9 +42,9 @@ everywhere it's used.
 
 :root {
     /* Colors */
-    --primary-color: #2c3e50;
+    --primary-color: #000000;
     --secondary-color: #34495e;
-    --accent-color: #2672ad;
+    --accent-color: #727272;
     --text-dark: #2c3e50;
     --text-light: #5f6f73;
     /*
@@ -304,7 +304,7 @@ header {
 */
 
 .hero {
-    background-color: var(--primary-color);
+    background: radial-gradient(circle, var(--primary-color), var(--accent-color));
     /*
     Try replacing with:
     background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
@@ -354,10 +354,11 @@ header {
 
 .card {
     background-color: var(--white);
-    padding: var(--spacing-md);
-    border-radius: var(--radius-md);
+    padding: 1rem 3rem;
+    border-radius: 5%;
     box-shadow: var(--shadow-md);
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    border: 2px dashed var(--accent-color);
     /*
     The transition property here makes hover animations smooth.
     → Exercise 22: Add the .card:hover rule below
