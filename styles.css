@@ -372,13 +372,17 @@ header {
 }
 */
 
-/* → Exercise 18: Uncomment to style the skills section differently
 .skills-section {
     background-color: var(--light-gray);
 }
 
-.skills-section .card {
-    border-left: 4px solid var(--accent-color);
+.card {
+    border-left: 10px solid var(--accent-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
 */
 
@@ -584,7 +588,6 @@ These rules take effect when the screen is 768px or narrower.
     h2 { font-size: 1.5rem; }
 }
 
-/* → Exercise 24: Try adding this smaller breakpoint
 @media (max-width: 480px) {
     .hero h1 {
         font-size: 1.75rem;
@@ -593,12 +596,7 @@ These rules take effect when the screen is 768px or narrower.
     .container {
         padding: 0 1rem;
     }
-    
-    .card {
-        padding: 1rem;
-    }
 }
-*/
 
 
 /*
