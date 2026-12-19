@@ -2,42 +2,6 @@
 ================================================================================
 styles.css — The Stylesheet
 ================================================================================
-
-This file controls how your HTML looks. Both index.html and about.html link
-to this same file, which is why they share the same styling.
-
-The file is organized into sections. Use the table of contents below to find
-specific areas, or just scroll through to explore.
-
-Table of Contents:
-1. CSS Variables
-2. Reset & Base Styles
-3. Typography
-4. Layout & Container
-5. Header & Navigation
-6. Hero Section
-7. Sections & Cards
-8. Buttons
-9. About Page
-10. Footer
-11. Images
-12. Utilities
-13. Responsive Styles (Media Queries)
-
-================================================================================
-*/
-
-
-/*
-================================================================================
-1. CSS VARIABLES
-================================================================================
-
-Variables let you define values once and reuse them throughout. They're defined
-with -- prefix and used with var(). Changing a variable here changes it
-everywhere it's used.
-
-→ Exercise 13: Try changing these colors and watch what happens
 */
 
 :root {
@@ -167,19 +131,10 @@ a:hover {
 a:focus {
     outline: 2px solid var(--accent-color);
     outline-offset: 2px;
-    /*
-    Focus styles are essential for keyboard navigation.
-    → Exercise 23: Press Tab to move through links and see this outline
-    */
+    
 }
 
-/*
-The skip link is the first link on every page. It is hidden until a keyboard
-user presses Tab, then it appears at the top left. Following it jumps past
-the navigation to the main content. Screen readers still announce it while it
-is hidden, because clip hides it visually without removing it from the page.
-→ Exercise 23: Press Tab once on a freshly loaded page to see it
-*/
+
 .skip-link {
     position: absolute;
     left: 0;
@@ -214,13 +169,6 @@ is hidden, because clip hides it visually without removing it from the page.
     max-width: 1200px;
     margin: 0 auto;
     padding: 0 var(--spacing-md);
-    /*
-    max-width prevents content from stretching too wide on large screens.
-    margin: 0 auto centers the container (auto left/right margins split
-    available space evenly).
-    
-    → Exercise 19: Try changing max-width or removing margin: 0 auto
-    */
 }
 
 
@@ -229,32 +177,15 @@ is hidden, because clip hides it visually without removing it from the page.
 5. HEADER & NAVIGATION
 ================================================================================
 
-→ Exercise 20: Explore position: sticky here
-*/
 
-header {
-    background-color: var(--primary-color);
-    color: var(--white);
-    padding: var(--spacing-sm) 0;
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    /*
-    position: sticky + top: 0 makes the header stick to the top when you scroll.
-    z-index ensures it appears above other content.
-    
-    Try changing sticky to fixed or relative and scroll your page.
-    */
-}
+
+*/
 
 .header-content {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    /*
-    Flexbox places logo on left, nav on right.
-    justify-content: space-between pushes them to opposite ends.
-    */
+    
 }
 
 .logo {
@@ -273,7 +204,7 @@ header {
     display: flex;
     list-style: none;
     gap: var(--spacing-md);
-    /* gap creates space between flex items */
+    
 }
 
 .main-nav a {
@@ -299,16 +230,12 @@ header {
 6. HERO SECTION
 ================================================================================
 
-→ Exercise 14: Try changing the background to a gradient
-→ Exercise 17: Experiment with text-align
+
 */
 
 .hero {
     background: radial-gradient(circle, var(--primary-color), var(--accent-color));
-    /*
-    Try replacing with:
-    background: linear-gradient(135deg, var(--primary-color), var(--accent-color));
-    */
+    
     color: var(--white);
     text-align: center;
     padding: var(--spacing-xl) 0;
@@ -331,10 +258,7 @@ header {
 7. SECTIONS & CARDS
 ================================================================================
 
-→ Exercise 15: Explore padding here
-→ Exercise 16: Experiment with border-radius and borders
-→ Exercise 18: Try adding section-specific styles
-→ Exercise 22: Add hover effects
+
 */
 
 .section {
@@ -359,18 +283,10 @@ header {
     box-shadow: var(--shadow-md);
     transition: transform var(--transition-fast), box-shadow var(--transition-fast);
     border: 2px dashed var(--accent-color);
-    /*
-    The transition property here makes hover animations smooth.
-    → Exercise 22: Add the .card:hover rule below
-    */
+    
 }
 
-/* → Exercise 22: Uncomment to add hover effects
-.card:hover {
-    transform: translateY(-5px);
-    box-shadow: var(--shadow-lg);
-}
-*/
+
 
 .skills-section {
     background-color: var(--light-gray);
@@ -391,6 +307,9 @@ header {
     background-color: var(--primary-color);
     color: var(--white);
     text-align: center;
+    border-top: 1px soled var(--accent-color);
+    padding-top: 20px;
+    margin-top: 40px;
 }
 
 .contact-section h2 {
@@ -466,7 +385,6 @@ header {
 .about-content {
     max-width: 800px;
     margin: 0 auto;
-    /* Narrower width for readability */
 }
 
 .about-content h2 {
@@ -492,7 +410,7 @@ header {
 10. FOOTER
 ================================================================================
 
-→ Exercise 21: Notice margin-top: auto and how it works with flexbox on body
+
 */
 
 footer {
@@ -501,11 +419,7 @@ footer {
     padding: var(--spacing-md) 0;
     text-align: center;
     margin-top: auto;
-    /*
-    margin-top: auto pushes the footer to the bottom because body is
-    display: flex with flex-direction: column. The auto margin takes up
-    all available space above the footer.
-    */
+   
 }
 
 footer p {
@@ -519,7 +433,7 @@ footer p {
 11. IMAGES
 ================================================================================
 
-→ Exercise 9: Add an image and use these styles
+
 */
 
 .profile-image {
@@ -531,10 +445,7 @@ footer p {
     width: 100%;
     height: auto;
     border-radius: var(--radius-md);
-    /*
-    width: 100% + height: auto keeps the image's aspect ratio.
-    The image scales to fit its container without distorting.
-    */
+   
 }
 
 .profile-image figcaption {
@@ -550,7 +461,7 @@ footer p {
 12. UTILITIES
 ================================================================================
 
-Small helper classes for common needs.
+
 */
 
 .text-center { text-align: center; }
@@ -562,17 +473,13 @@ Small helper classes for common needs.
 13. RESPONSIVE STYLES (MEDIA QUERIES)
 ================================================================================
 
-Media queries apply styles only when certain conditions are met.
-These rules take effect when the screen is 768px or narrower.
-
-→ Exercise 24: Add more breakpoints or modify these
 */
 
 @media (max-width: 768px) {
     .header-content {
         flex-direction: column;
         gap: var(--spacing-sm);
-        /* Stack logo and nav vertically on smaller screens */
+        
     }
 
     .main-nav ul {
@@ -599,15 +506,4 @@ These rules take effect when the screen is 768px or narrower.
 }
 
 
-/*
-================================================================================
-END OF STYLESHEET
-================================================================================
 
-As you work through the exercises, you'll encounter most of these rules.
-The comments point to relevant exercises, but feel free to experiment with
-anything that catches your interest.
-
-If something breaks, that's useful information—you've learned what that
-rule does. You can always undo changes or start fresh.
-*/
