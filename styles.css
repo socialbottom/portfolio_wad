@@ -181,6 +181,12 @@ a:focus {
 
 */
 
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: var(--spacing-sm) 0;
+}
+
 .header-content {
     display: flex;
     justify-content: space-between;
@@ -300,14 +306,14 @@ a:focus {
     transform: translateY(-5px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
 }
-*/
+
 
 /* Contact section styling (for Exercise 11) */
 .contact-section {
     background-color: var(--primary-color);
     color: var(--white);
     text-align: center;
-    border-top: 1px soled var(--accent-color);
+    border-top: 1px solid var(--accent-color);
     padding-top: 20px;
     margin-top: 40px;
 }
@@ -327,6 +333,27 @@ a:focus {
     border-color: var(--light-gray);
 }
 
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+th, td {
+    border: 1px solid var(--accent-color);
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
 
 /*
 ================================================================================
