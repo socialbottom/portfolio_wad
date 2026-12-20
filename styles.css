@@ -117,15 +117,21 @@ p:last-child {
 strong { font-weight: 700; }
 em { font-style: italic; }
 
-a {
+a:link {
     color: var(--accent-color);
-    text-decoration: none;
-    transition: color var(--transition-fast);
+}
+
+a:visited {
+    color: var(--secondary-color);
 }
 
 a:hover {
     color: var(--primary-color);
     text-decoration: underline;
+}
+
+a:active {
+    color: var(--primary-color);
 }
 
 a:focus {
@@ -282,26 +288,21 @@ header {
     font-size: 1.125rem;
 }
 
-.card {
-    background-color: var(--white);
-    padding: 1rem 3rem;
-    border-radius: 5%;
-    box-shadow: var(--shadow-md);
-    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
-    border: 2px dashed var(--accent-color);
-    
-}
 
-
-
-.skills-section {
+#skills {
     background-color: var(--light-gray);
 }
 
 .card {
+    background-color: var(--white);
+    padding: 1rem 2rem;
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-md);
+    transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+    border: 2px solid var(--accent-color);
     border-left: 10px solid var(--accent-color);
-    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
+
 .card:hover {
     transform: translateY(-5px);
     box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
@@ -493,6 +494,42 @@ footer p {
 
 .text-center { text-align: center; }
 .text-light { color: var(--text-light); }
+
+
+
+
+
+
+
+
+
+
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 16px;
+    border: 1px solid var(--accent-color);
+    border-radius: var(--radius-sm);
+    font-family: var(--font-main);
+    font-size: 1rem;
+}
+
+input:focus, textarea:focus {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+button {
+    font-family: var(--font-main);
+}
+
+
+
+
+
+
+
 
 
 /*
